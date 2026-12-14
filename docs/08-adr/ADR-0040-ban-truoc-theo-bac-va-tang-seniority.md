@@ -90,7 +90,7 @@ trường. Người mua sớm chịu **rủi ro dự án không thành** mà kh�
 
 ### 2.1. Nhu cầu là thật
 
-Escrow giải ngân theo milestone `M0 → M1 → M2 → M3/M4` (REQ-M5-006). Mốc `M2` cần
+Escrow giải ngân theo ba milestone mặc định `M0 → M1 → M2` (REQ-M5-006); `M3` và `M4` là cổng phát hành với `payout_bps` bằng 0 hoặc không có (`yellowpaper-vi.md` §4.4). Mốc `M2` cần
 `N_sess ≥ 500` **và** `N_duel ≥ 50` **và** `LCB₀.₉₅ > 0.50` (`yellowpaper-vi.md` §4.4). Với một
 studio nhỏ, đạt `M2` có thể mất **hàng tháng**. Trong khoảng đó studio **không có tiền** để làm
 bản tiếp theo, dù người chơi đã trả tiền.

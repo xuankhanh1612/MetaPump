@@ -627,7 +627,7 @@ từ đó** (`base_sha256`). Không khai được thì không nộp được.
 
 **③ Escrow theo milestone** — không đạt thì không có tiền
 
-- Vốn nằm trong escrow on-chain, giải ngân theo M0→M3.
+- Vốn nằm trong escrow on-chain, giải ngân theo ba mốc mặc định M0→M1→M2 (`REQ-M5-006`); `M3` và `M4` là cổng phát hành, không giải ngân.
 - Fail M0 ⇒ người mua được hoàn tiền.
 - Sau 90 ngày, program trở thành **immutable** — không ai sửa được luật giữa đường.
 
